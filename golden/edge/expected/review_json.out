@@ -1,0 +1,41 @@
+{
+  "window": 400,
+  "items": [
+    {
+      "policy_id": "POL-201",
+      "version": "2.1",
+      "due": "2024-02-29",
+      "days_left": -823,
+      "owner": "Office | Manager",
+      "status": "OVERDUE"
+    },
+    {
+      "policy_id": "POL-203",
+      "version": "1",
+      "due": "2025-05-31",
+      "days_left": -366,
+      "owner": "Treasurer",
+      "status": "OVERDUE"
+    },
+    {
+      "policy_id": "POL-203",
+      "version": "1",
+      "due": "2026-05-31",
+      "days_left": -1,
+      "owner": "Treasurer \"Acting\"",
+      "status": "OVERDUE"
+    },
+    {
+      "policy_id": "POL-202",
+      "version": "v3",
+      "due": "2026-06-01",
+      "days_left": 0,
+      "owner": "Board Chair",
+      "status": "DUE SOON"
+    }
+  ],
+  "summary": {
+    "OVERDUE": 3,
+    "DUE SOON": 1
+  }
+}

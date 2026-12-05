@@ -1,0 +1,7 @@
+{
+  "rows": 5,
+  "skipped": [
+    "policies/e-nofm.md"
+  ],
+  "out": "out/register.csv"
+}

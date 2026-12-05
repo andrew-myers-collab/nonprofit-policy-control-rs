@@ -1,0 +1,23 @@
+{
+  "grants": [
+    {
+      "grant_id": "G-100",
+      "funder": "Demo Community Fund",
+      "topic": "conflict of interest",
+      "ok": true,
+      "text": "OK  POL-001 v2 adopted Jan 12, 2026, next review Jan 12, 2027"
+    },
+    {
+      "grant_id": "G-100",
+      "funder": "Demo Community Fund",
+      "topic": "whistleblower",
+      "ok": true,
+      "text": "OK  POL-002 v1.0 adopted Sep 10, 2025, next review Sep 10, 2027"
+    }
+  ],
+  "findings": [],
+  "summary": {
+    "ERROR": 0,
+    "WARN": 0
+  }
+}

@@ -1,0 +1,11 @@
+G-900  CAFÉ   SAFETY  OK  POL-201 v2.1 adopted Aug 31, 2023, next review Feb 29, 2024
+G-900  due today  GAP  POL-202 vv3 adopted Mar 01, 2026: GR003
+G-901  day topic  GAP  POL-203 v1 adopted May 31, 2025: GR002
+G-901  missing topic  GAP  none adopted
+Coverage: 4 required topics, 1 covered, 3 not covered
+grants.csv:3: GR003 ERROR Grant G-900 needs board adoption. POL-202 has no board resolution.
+grants.csv:4: GR002 ERROR Grant G-901 needs day topic reviewed within 12 months. POL-203 was last adopted on May 31, 2025.
+grants.csv:4: GR004 WARN 2 adopted policies cover day topic: POL-203, POL-203. Keep one.
+grants.csv:5: GR001 ERROR Grant G-901 needs a missing topic policy. None is adopted.
+register.csv:5: GR005 INFO No grant requires the topic 'future' (REF-1).
+register.csv:6: GR005 INFO No grant requires the topic 'old topic' (REF-2).

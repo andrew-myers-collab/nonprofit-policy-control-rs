@@ -1,0 +1,8 @@
+policy_id,title,topic,version,adopted_date,review_cycle_months,owner,status,path
+POL-001,Conflict of Interest Policy,conflict of interest,2,2026-01-12,12,Board Secretary,adopted,../policies/conflict-of-interest.md
+POL-002,Whistleblower Policy,whistleblower,1.0,2025-09-10,24,Board Secretary,adopted,../policies/whistleblower.md
+POL-003,Records Retention Policy,records retention,1.0.1,2025-06-21,12,Executive Director,adopted,../policies/records-retention.md
+POL-004,Financial Controls Policy,financial controls,1,2024-01-15,12,Treasurer,adopted,../policies/financial-controls.md
+POL-006,Data Privacy Policy,data privacy,1.0,2025-11-20,12,Executive Director,adopted,../policies/data-privacy.md
+POL-007,Gift Acceptance Policy,gift acceptance,0.1,2026-09-01,12,Board Chair,draft,../policies/gift-acceptance.md
+POL-008,Expense Reimbursement Policy,expense reimbursement,1.0,2025-10-05,12,Treasurer,adopted,../policies/expense-reimbursement.md

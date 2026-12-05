@@ -1,0 +1,8 @@
+grant_id,funder,required_topic,max_review_months,board_adoption_required
+G-100,Demo Community Fund,conflict of interest,12,yes
+G-100,Demo Community Fund,whistleblower,24,yes
+G-100,Demo Community Fund,records retention,36,no
+G-101,Example Family Foundation,financial controls,12,yes
+G-101,Example Family Foundation,data privacy,24,no
+G-101,Example Family Foundation,expense reimbursement,24,no
+G-102,Sample County Program,gift acceptance,12,yes

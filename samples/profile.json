@@ -1,0 +1,12 @@
+{
+  "required_sections": [
+    "Purpose",
+    "Scope",
+    "Policy",
+    "Responsibilities",
+    "Procedure?",
+    "Review"
+  ],
+  "version_pattern": "^\\d+(\\.\\d+)?$",
+  "reference_pattern": "\\b(POL-\\d{3})\\b"
+}

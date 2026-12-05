@@ -1,0 +1,3 @@
+grant_id,funder,required_topic,max_review_months,board_adoption_required
+G-100,Demo Community Fund,conflict of interest,12,yes
+G-100,Demo Community Fund,whistleblower,24,yes

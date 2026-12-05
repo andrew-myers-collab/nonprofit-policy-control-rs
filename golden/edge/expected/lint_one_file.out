@@ -1,0 +1,6 @@
+policies/c-yesterday.md:-: PC010 ERROR The required section 'Policy' is missing.
+policies/c-yesterday.md:-: PC010 ERROR The required section 'Responsibilities' is missing.
+policies/c-yesterday.md:6: PC030 ERROR The review was due on May 31, 2026, 1 day ago.
+register.csv:6: PC051 ERROR The file 'policies/gone.md' for REF-2 does not exist.
+register.csv:8: PC050 ERROR The policy_id POL-203 appears twice in the register (lines 4 and 8).
+Linted 1 files: 5 ERROR, 0 WARN

@@ -1,0 +1,34 @@
+# Policy lint report
+
+Linted 6 files: 19 ERROR, 7 WARN
+
+| ID | Severity | Where | Message |
+| --- | --- | --- | --- |
+| GR003 | ERROR | grants.csv:3 | Grant G-900 needs board adoption. POL-202 has no board resolution. |
+| GR002 | ERROR | grants.csv:4 | Grant G-901 needs day topic reviewed within 12 months. POL-203 was last adopted on May 31, 2025. |
+| GR004 | WARN | grants.csv:4 | 2 adopted policies cover day topic: POL-203, POL-203. Keep one. |
+| GR001 | ERROR | grants.csv:5 | Grant G-901 needs a missing topic policy. None is adopted. |
+| PC030 | ERROR | policies/a-leap.md:7 | The review was due on Feb 29, 2024, 823 days ago. |
+| PC040 | ERROR | policies/a-leap.md:17 | REF-7 is not in the register. |
+| PC003 | ERROR | policies/b-today.md:5 | The version 'v3' does not match the pattern ^\d+(\.\d+)?$. |
+| PC031 | WARN | policies/b-today.md:6 | The review is due on Jun 01, 2026, in 0 days. |
+| PC020 | ERROR | policies/b-today.md:7 | This policy is adopted but has no board resolution. Name the minutes item. |
+| PC042 | WARN | policies/b-today.md:15 | REF-1 is still a draft. An adopted policy should not depend on it. |
+| PC012 | WARN | policies/b-today.md:20 | The section 'Review' has no text. |
+| PC030 | ERROR | policies/c-yesterday.md:6 | The review was due on May 31, 2026, 1 day ago. |
+| PC041 | ERROR | policies/c-yesterday.md:13 | REF-2 is retired. Remove the reference. |
+| PC052 | WARN | policies/d-bad.md:- | This file is not in the register. |
+| PC002 | ERROR | policies/d-bad.md:1 | The field 'owner' is empty or missing. |
+| PC002 | ERROR | policies/d-bad.md:5 | The field 'version' is empty or missing. |
+| PC004 | ERROR | policies/d-bad.md:6 | The adopted_date '2026-02-30' is not a date in YYYY-MM-DD form. |
+| PC002 | ERROR | policies/d-bad.md:7 | The field 'board_resolution' is empty or missing. |
+| PC004 | ERROR | policies/d-bad.md:8 | The review_cycle_months '61' must be a whole number from 1 to 60. |
+| PC004 | ERROR | policies/d-bad.md:9 | The status 'active' must be draft, adopted, or retired. |
+| PC001 | ERROR | policies/e-nofm.md:1 | This file has no front matter. Add a block between two --- lines at the top. |
+| PC010 | ERROR | policies/sub/f-future.MD:- | The required section 'Purpose' is missing. |
+| PC005 | WARN | policies/sub/f-future.MD:6 | The adopted_date 2027-01-01 is after today (2026-06-01). |
+| PC011 | WARN | policies/sub/f-future.MD:15 | The section 'Rules' is out of order. Expected order: Purpose, Scope, Rules, Review. |
+| GR005 | INFO | register.csv:5 | No grant requires the topic 'future' (REF-1). |
+| GR005 | INFO | register.csv:6 | No grant requires the topic 'old topic' (REF-2). |
+| PC051 | ERROR | register.csv:6 | The file 'policies/gone.md' for REF-2 does not exist. |
+| PC050 | ERROR | register.csv:8 | The policy_id POL-203 appears twice in the register (lines 4 and 8). |

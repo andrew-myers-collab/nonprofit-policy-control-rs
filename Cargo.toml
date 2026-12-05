@@ -1,0 +1,21 @@
+[package]
+name = "nonprofit-policy-control-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Policy register and linter for grant-required policies (Rust port of nonprofit-policy-control)"
+publish = false
+
+[lib]
+name = "policyctl"
+path = "src/lib.rs"
+
+[[bin]]
+name = "policyctl"
+path = "src/main.rs"
+
+[dependencies]
+# User profiles hold regular expressions (version and reference patterns).
+regex = "=1.11.1"
+# Read the optional JSON profile. Output JSON is written by hand to keep key order.
+serde_json = "=1.0.133"

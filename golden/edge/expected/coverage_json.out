@@ -1,0 +1,66 @@
+{
+  "grants": [
+    {
+      "grant_id": "G-900",
+      "funder": "Demo Test Fund",
+      "topic": "CAF\u00c9   SAFETY",
+      "ok": true,
+      "text": "OK  POL-201 v2.1 adopted Aug 31, 2023, next review Feb 29, 2024"
+    },
+    {
+      "grant_id": "G-900",
+      "funder": "Demo Test Fund",
+      "topic": "due today",
+      "ok": false,
+      "text": "GAP  POL-202 vv3 adopted Mar 01, 2026: GR003"
+    },
+    {
+      "grant_id": "G-901",
+      "funder": "Sample, Trust",
+      "topic": "day topic",
+      "ok": false,
+      "text": "GAP  POL-203 v1 adopted May 31, 2025: GR002"
+    },
+    {
+      "grant_id": "G-901",
+      "funder": "Sample, Trust",
+      "topic": "missing topic",
+      "ok": false,
+      "text": "GAP  none adopted"
+    }
+  ],
+  "findings": [
+    {
+      "path": "grants.csv",
+      "loc": 3,
+      "id": "GR003",
+      "severity": "ERROR",
+      "message": "Grant G-900 needs board adoption. POL-202 has no board resolution."
+    },
+    {
+      "path": "grants.csv",
+      "loc": 4,
+      "id": "GR002",
+      "severity": "ERROR",
+      "message": "Grant G-901 needs day topic reviewed within 12 months. POL-203 was last adopted on May 31, 2025."
+    },
+    {
+      "path": "grants.csv",
+      "loc": 4,
+      "id": "GR004",
+      "severity": "WARN",
+      "message": "2 adopted policies cover day topic: POL-203, POL-203. Keep one."
+    },
+    {
+      "path": "grants.csv",
+      "loc": 5,
+      "id": "GR001",
+      "severity": "ERROR",
+      "message": "Grant G-901 needs a missing topic policy. None is adopted."
+    }
+  ],
+  "summary": {
+    "ERROR": 3,
+    "WARN": 1
+  }
+}

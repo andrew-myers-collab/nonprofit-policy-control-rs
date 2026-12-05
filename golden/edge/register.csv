@@ -1,0 +1,8 @@
+policy_id,title,topic,version,adopted_date,review_cycle_months,owner,status,path
+POL-201,Leap Day Policy,Café Safety,2.1,2023-08-31,6,Office | Manager,adopted,policies/a-leap.md
+POL-202,Today Policy,Due Today,v3,2026-03-01,3,Board Chair,adopted,policies/b-today.md
+POL-203,Yesterday Policy,day topic,1,2025-05-31,12,"Treasurer ""Acting""",adopted,policies/c-yesterday.md
+REF-1,Future Draft,future,0.1,2027-01-01,12,Board Chair,draft,policies/sub/f-future.MD
+REF-2,Retired One,old topic,1,2020-01-01,12,Treasurer,retired,policies/gone.md
+
+POL-203,Duplicate,day topic,1,2024-05-31,12,Treasurer,adopted,policies/c-yesterday.md

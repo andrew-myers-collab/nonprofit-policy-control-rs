@@ -1,0 +1,27 @@
+grants.csv:3: GR003 ERROR Grant G-900 needs board adoption. POL-202 has no board resolution.
+grants.csv:4: GR002 ERROR Grant G-901 needs day topic reviewed within 12 months. POL-203 was last adopted on May 31, 2025.
+grants.csv:4: GR004 WARN 2 adopted policies cover day topic: POL-203, POL-203. Keep one.
+grants.csv:5: GR001 ERROR Grant G-901 needs a missing topic policy. None is adopted.
+policies/a-leap.md:7: PC030 ERROR The review was due on Feb 29, 2024, 823 days ago.
+policies/a-leap.md:17: PC040 ERROR REF-7 is not in the register.
+policies/b-today.md:5: PC003 ERROR The version 'v3' does not match the pattern ^\d+(\.\d+)?$.
+policies/b-today.md:6: PC031 WARN The review is due on Jun 01, 2026, in 0 days.
+policies/b-today.md:7: PC020 ERROR This policy is adopted but has no board resolution. Name the minutes item.
+policies/b-today.md:15: PC042 WARN REF-1 is still a draft. An adopted policy should not depend on it.
+policies/b-today.md:20: PC012 WARN The section 'Review' has no text.
+policies/c-yesterday.md:6: PC030 ERROR The review was due on May 31, 2026, 1 day ago.
+policies/c-yesterday.md:13: PC041 ERROR REF-2 is retired. Remove the reference.
+policies/d-bad.md:-: PC052 WARN This file is not in the register.
+policies/d-bad.md:1: PC002 ERROR The field 'owner' is empty or missing.
+policies/d-bad.md:5: PC002 ERROR The field 'version' is empty or missing.
+policies/d-bad.md:6: PC004 ERROR The adopted_date '2026-02-30' is not a date in YYYY-MM-DD form.
+policies/d-bad.md:7: PC002 ERROR The field 'board_resolution' is empty or missing.
+policies/d-bad.md:8: PC004 ERROR The review_cycle_months '61' must be a whole number from 1 to 60.
+policies/d-bad.md:9: PC004 ERROR The status 'active' must be draft, adopted, or retired.
+policies/e-nofm.md:1: PC001 ERROR This file has no front matter. Add a block between two --- lines at the top.
+policies/sub/f-future.MD:-: PC010 ERROR The required section 'Purpose' is missing.
+policies/sub/f-future.MD:6: PC005 WARN The adopted_date 2027-01-01 is after today (2026-06-01).
+policies/sub/f-future.MD:15: PC011 WARN The section 'Rules' is out of order. Expected order: Purpose, Scope, Rules, Review.
+register.csv:6: PC051 ERROR The file 'policies/gone.md' for REF-2 does not exist.
+register.csv:8: PC050 ERROR The policy_id POL-203 appears twice in the register (lines 4 and 8).
+Linted 6 files: 19 ERROR, 7 WARN

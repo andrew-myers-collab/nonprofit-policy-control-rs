@@ -1,0 +1,25 @@
+{
+  "window": 60,
+  "items": [
+    {
+      "policy_id": "POL-004",
+      "version": "1",
+      "due": "2025-01-15",
+      "days_left": -502,
+      "owner": "Treasurer",
+      "status": "OVERDUE"
+    },
+    {
+      "policy_id": "POL-003",
+      "version": "1.0.1",
+      "due": "2026-06-21",
+      "days_left": 20,
+      "owner": "Executive Director",
+      "status": "DUE SOON"
+    }
+  ],
+  "summary": {
+    "OVERDUE": 1,
+    "DUE SOON": 1
+  }
+}

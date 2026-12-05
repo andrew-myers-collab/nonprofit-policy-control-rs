@@ -1,0 +1,170 @@
+{
+  "files": 8,
+  "findings": [
+    {
+      "path": "grants.csv",
+      "loc": 5,
+      "id": "GR002",
+      "severity": "ERROR",
+      "message": "Grant G-101 needs financial controls reviewed within 12 months. POL-004 was last adopted on Jan 15, 2024."
+    },
+    {
+      "path": "grants.csv",
+      "loc": 5,
+      "id": "GR003",
+      "severity": "ERROR",
+      "message": "Grant G-101 needs board adoption. POL-004 has no board resolution."
+    },
+    {
+      "path": "grants.csv",
+      "loc": 6,
+      "id": "GR004",
+      "severity": "WARN",
+      "message": "2 adopted policies cover data privacy: POL-006, POL-009. Keep one."
+    },
+    {
+      "path": "grants.csv",
+      "loc": 8,
+      "id": "GR001",
+      "severity": "ERROR",
+      "message": "Grant G-102 needs a gift acceptance policy. None is adopted."
+    },
+    {
+      "path": "policies/data-privacy.md",
+      "loc": 5,
+      "id": "PC053",
+      "severity": "ERROR",
+      "message": "The register says version is '1.1'. This file says '1.0'."
+    },
+    {
+      "path": "policies/data-privacy.md",
+      "loc": 6,
+      "id": "PC021",
+      "severity": "WARN",
+      "message": "The adoption date differs from the register. Check the board minutes and fix one of them."
+    },
+    {
+      "path": "policies/data-privacy.md",
+      "loc": 6,
+      "id": "PC053",
+      "severity": "ERROR",
+      "message": "The register says adopted_date is '2025-11-21'. This file says '2025-11-20'."
+    },
+    {
+      "path": "policies/data-privacy.md",
+      "loc": 22,
+      "id": "PC011",
+      "severity": "WARN",
+      "message": "The section 'Scope' is out of order. Expected order: Purpose, Scope, Policy, Responsibilities, Procedure, Review."
+    },
+    {
+      "path": "policies/data-privacy.md",
+      "loc": 30,
+      "id": "PC012",
+      "severity": "WARN",
+      "message": "The section 'Procedure' has no text."
+    },
+    {
+      "path": "policies/expense-reimbursement.md",
+      "loc": null,
+      "id": "PC052",
+      "severity": "WARN",
+      "message": "This file is not in the register."
+    },
+    {
+      "path": "policies/expense-reimbursement.md",
+      "loc": 24,
+      "id": "PC042",
+      "severity": "WARN",
+      "message": "POL-007 is still a draft. An adopted policy should not depend on it."
+    },
+    {
+      "path": "policies/financial-controls.md",
+      "loc": 6,
+      "id": "PC030",
+      "severity": "ERROR",
+      "message": "The review was due on Jan 15, 2025, 502 days ago."
+    },
+    {
+      "path": "policies/financial-controls.md",
+      "loc": 7,
+      "id": "PC020",
+      "severity": "ERROR",
+      "message": "This policy is adopted but has no board resolution. Name the minutes item."
+    },
+    {
+      "path": "policies/gift-acceptance.md",
+      "loc": 6,
+      "id": "PC005",
+      "severity": "WARN",
+      "message": "The adopted_date 2026-09-01 is after today (2026-06-01)."
+    },
+    {
+      "path": "policies/records-retention.md",
+      "loc": null,
+      "id": "PC010",
+      "severity": "ERROR",
+      "message": "The required section 'Responsibilities' is missing."
+    },
+    {
+      "path": "policies/records-retention.md",
+      "loc": 5,
+      "id": "PC003",
+      "severity": "ERROR",
+      "message": "The version '1.0.1' does not match the pattern ^\\d+(\\.\\d+)?$."
+    },
+    {
+      "path": "policies/records-retention.md",
+      "loc": 6,
+      "id": "PC031",
+      "severity": "WARN",
+      "message": "The review is due on Jun 21, 2026, in 20 days."
+    },
+    {
+      "path": "policies/records-retention.md",
+      "loc": 24,
+      "id": "PC040",
+      "severity": "ERROR",
+      "message": "POL-099 is not in the register."
+    },
+    {
+      "path": "policies/records-retention.md",
+      "loc": 24,
+      "id": "PC041",
+      "severity": "ERROR",
+      "message": "POL-010 is retired. Remove the reference."
+    },
+    {
+      "path": "policies/volunteer-screening.md",
+      "loc": 1,
+      "id": "PC001",
+      "severity": "ERROR",
+      "message": "This file has no front matter. Add a block between two --- lines at the top."
+    },
+    {
+      "path": "register.csv",
+      "loc": 8,
+      "id": "PC051",
+      "severity": "ERROR",
+      "message": "The file 'policies/data-privacy-2025.md' for POL-009 does not exist."
+    },
+    {
+      "path": "register.csv",
+      "loc": 9,
+      "id": "PC051",
+      "severity": "ERROR",
+      "message": "The file 'policies/petty-cash.md' for POL-010 does not exist."
+    },
+    {
+      "path": "register.csv",
+      "loc": 10,
+      "id": "PC051",
+      "severity": "ERROR",
+      "message": "The file 'policies/expense-reimbursement-2025.md' for POL-011 does not exist."
+    }
+  ],
+  "summary": {
+    "ERROR": 15,
+    "WARN": 8
+  }
+}

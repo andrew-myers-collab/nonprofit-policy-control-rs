@@ -1,0 +1,13 @@
+lint_json 1 --today 2026-06-01 --format json lint policies --register register.csv --grants grants.csv --profile profile.json
+lint_json_verbose 1 --today 2026-06-01 --format json --verbose lint policies --register register.csv --grants grants.csv --profile profile.json
+lint_text 1 --today 2026-06-01 lint policies --register register.csv --grants grants.csv --profile profile.json --window 0
+lint_md 1 --today 2026-06-01 --format md lint policies --register register.csv --grants grants.csv --profile profile.json
+lint_default_profile 1 --today 2026-06-01 lint policies --register register.csv
+lint_one_file 1 --today 2026-06-01 lint policies/c-yesterday.md policies/c-yesterday.md --register=register.csv
+coverage_json 1 --today 2026-06-01 --format json coverage --register register.csv --grants grants.csv
+coverage_text 1 --today 2026-06-01 coverage --register register.csv --grants grants.csv --verbose
+coverage_md 1 --today 2026-06-01 --format md coverage --register register.csv --grants grants.csv
+review_json 1 --today 2026-06-01 --format json review-due --register register.csv --window 400
+review_text 1 --today 2026-06-01 review-due --register register.csv --window 0
+review_md 1 --today 2026-06-01 --format md review-due --register register.csv --window 400
+register_json 0 --format json register policies --out out/register.csv

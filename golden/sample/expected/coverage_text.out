@@ -1,0 +1,13 @@
+G-100  conflict of interest  OK  POL-001 v2 adopted Jan 12, 2026, next review Jan 12, 2027
+G-100  whistleblower  OK  POL-002 v1.0 adopted Sep 10, 2025, next review Sep 10, 2027
+G-100  records retention  OK  POL-003 v1.0.1 adopted Jun 21, 2025, next review Jun 21, 2026
+G-101  financial controls  GAP  POL-004 v1 adopted Jan 15, 2024: GR002 GR003
+G-101  data privacy  OK  POL-006 v1.1 adopted Nov 21, 2025, next review Nov 21, 2026
+G-101  expense reimbursement  OK  POL-011 v1.0 adopted Aug 01, 2025, next review Aug 01, 2027
+G-102  gift acceptance  GAP  none adopted
+Coverage: 7 required topics, 5 covered, 2 not covered
+grants.csv:5: GR002 ERROR Grant G-101 needs financial controls reviewed within 12 months. POL-004 was last adopted on Jan 15, 2024.
+grants.csv:5: GR003 ERROR Grant G-101 needs board adoption. POL-004 has no board resolution.
+grants.csv:6: GR004 WARN 2 adopted policies cover data privacy: POL-006, POL-009. Keep one.
+grants.csv:8: GR001 ERROR Grant G-102 needs a gift acceptance policy. None is adopted.
+register.csv:9: GR005 INFO No grant requires the topic 'petty cash' (POL-010).

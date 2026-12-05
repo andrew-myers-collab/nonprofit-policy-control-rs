@@ -1,0 +1,24 @@
+grants.csv:5: GR002 ERROR Grant G-101 needs financial controls reviewed within 12 months. POL-004 was last adopted on Jan 15, 2024.
+grants.csv:5: GR003 ERROR Grant G-101 needs board adoption. POL-004 has no board resolution.
+grants.csv:6: GR004 WARN 2 adopted policies cover data privacy: POL-006, POL-009. Keep one.
+grants.csv:8: GR001 ERROR Grant G-102 needs a gift acceptance policy. None is adopted.
+policies/data-privacy.md:5: PC053 ERROR The register says version is '1.1'. This file says '1.0'.
+policies/data-privacy.md:6: PC021 WARN The adoption date differs from the register. Check the board minutes and fix one of them.
+policies/data-privacy.md:6: PC053 ERROR The register says adopted_date is '2025-11-21'. This file says '2025-11-20'.
+policies/data-privacy.md:22: PC011 WARN The section 'Scope' is out of order. Expected order: Purpose, Scope, Policy, Responsibilities, Procedure, Review.
+policies/data-privacy.md:30: PC012 WARN The section 'Procedure' has no text.
+policies/expense-reimbursement.md:-: PC052 WARN This file is not in the register.
+policies/expense-reimbursement.md:24: PC042 WARN POL-007 is still a draft. An adopted policy should not depend on it.
+policies/financial-controls.md:6: PC030 ERROR The review was due on Jan 15, 2025, 502 days ago.
+policies/financial-controls.md:7: PC020 ERROR This policy is adopted but has no board resolution. Name the minutes item.
+policies/gift-acceptance.md:6: PC005 WARN The adopted_date 2026-09-01 is after today (2026-06-01).
+policies/records-retention.md:-: PC010 ERROR The required section 'Responsibilities' is missing.
+policies/records-retention.md:5: PC003 ERROR The version '1.0.1' does not match the pattern ^\d+(\.\d+)?$.
+policies/records-retention.md:6: PC031 WARN The review is due on Jun 21, 2026, in 20 days.
+policies/records-retention.md:24: PC040 ERROR POL-099 is not in the register.
+policies/records-retention.md:24: PC041 ERROR POL-010 is retired. Remove the reference.
+policies/volunteer-screening.md:1: PC001 ERROR This file has no front matter. Add a block between two --- lines at the top.
+register.csv:8: PC051 ERROR The file 'policies/data-privacy-2025.md' for POL-009 does not exist.
+register.csv:9: PC051 ERROR The file 'policies/petty-cash.md' for POL-010 does not exist.
+register.csv:10: PC051 ERROR The file 'policies/expense-reimbursement-2025.md' for POL-011 does not exist.
+Linted 8 files: 15 ERROR, 8 WARN

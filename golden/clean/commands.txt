@@ -1,0 +1,6 @@
+lint_json 0 --today 2026-06-01 --format json lint policies --register register.csv --grants grants.csv
+lint_text 0 --today 2026-06-01 lint policies --register register.csv --grants grants.csv
+coverage_json 0 --today 2026-06-01 --format json coverage --register register.csv --grants grants.csv
+coverage_text 0 coverage --register register.csv --grants grants.csv --today 2026-06-01
+review_json 0 --today 2026-06-01 --format json review-due --register register.csv
+review_text 0 --today 2026-06-01 review-due --register register.csv
