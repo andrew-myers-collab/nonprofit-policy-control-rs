@@ -1,5 +1,7 @@
 # nonprofit-policy-control-rs
 
+[![ci](https://github.com/andrew-myers-collab/nonprofit-policy-control-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/nonprofit-policy-control-rs/actions/workflows/ci.yml)
+
 A Rust port of `nonprofit-policy-control`, a policy register and linter for grant-required policies. Same rules, same rule IDs, same messages, same exit codes, and the same output on the same synthetic data.
 
 ## Problem
